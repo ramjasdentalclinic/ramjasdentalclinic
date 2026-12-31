@@ -10,4 +10,4 @@ Brahampuri, Jaipur
 
 - [children dental clinic near me](https://www.ramjasdentalclinic.com/blog/preparing-child-first-dental-visit/)
 
-- [dental clinic in Jaipur](https://www.ramjasdentalclinic.com/services/)
+- [dental clinic in Jaipur](https://www.ramjasdentalclinic.com/)
